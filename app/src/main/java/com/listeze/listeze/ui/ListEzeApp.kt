@@ -208,7 +208,6 @@ private fun HomeRoute(
     onOpenList: (UUID) -> Unit,
     onManageStores: () -> Unit
 ) {
-    val state by vm.state.collectAsState()
     val lists = vm.listsForHome
     val active = vm.activeStore
     val shoppingName = vm.shoppingModeStoreName
